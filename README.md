@@ -24,6 +24,11 @@
 
   conda activate msgfplus
 
-  conda install -c conda-forge biopython,mono
+  conda install -c conda-forge biopython mono openjdk=17
+
+  conda install -c bioconda pyteomics
+
+  pip install numpy pandas matplotlib
+
   ```
   
