@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<!--MASIC processing status-->
+<Root>
+  <General>
+    <LastUpdate>2026-05-04 04:01:41 PM</LastUpdate>
+    <ProcessingStep>Cancelled</ProcessingStep>
+    <Progress>99.0</Progress>
+    <Error>Error writing data to output file</Error>
+  </General>
+  <Statistics>
+    <FreeMemoryMB>101551.1</FreeMemoryMB>
+    <MemoryUsageMB>154.9</MemoryUsageMB>
+    <PeakMemoryUsageMB>239.1</PeakMemoryUsageMB>
+    <CacheEventCount>37419</CacheEventCount>
+    <UnCacheEventCount>43717</UnCacheEventCount>
+    <SpectraPoolHitEventCount>24852</SpectraPoolHitEventCount>
+    <ProcessingTimeSec>50.1</ProcessingTimeSec>
+  </Statistics>
+</Root>
